@@ -16,6 +16,7 @@ pendrive_submission/
 
 # Personal email covering letter (contains personal address & phone; kept local only)
 Covering-Letter-Supreme-Court-Rules-2013.docx
+.~lock.*
 scripts/build_covering_letter.py
 
 # Third-party official Gazette & Central Act PDFs (cryptographically verified via SHA-256)
