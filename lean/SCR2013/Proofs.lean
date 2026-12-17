@@ -10,7 +10,7 @@ namespace SCR2013.Proofs
 open SCR2013
 open SCR2013.Facts
 
-/-! ## SC-01 (T1): Order VIII, Rule 9(3) Self-Referential Procedural Loop -/
+/-! ## SC-01 (T2): Order VIII, Rule 9(3) Self-Referential Procedural Loop -/
 
 def o8Rule9Sub3Spec : PendingProcedureSpec where
   cite := F_SC01_R9_3
@@ -212,7 +212,7 @@ theorem sc11_form29_stale_prefix_and_form28_civil_caption :
     (auditedFormsSample.filter (·.hardcodedCivilOnlyDespiteCriminalUse)).map (·.formNo) = [28] := by
   decide
 
-/-! ## SC-12 (T1): 2025 Gazette Short-Title Collision & Footnote Omission -/
+/-! ## SC-12 (T2): 2025 Gazette Short-Title Collision & Footnote Omission -/
 
 def gazettes2025 : List GazetteRecord := [
   ⟨"G.S.R. 163(E)", 2025, "2025-03-07", "Supreme Court (Amendment) Rules, 2025", true⟩,

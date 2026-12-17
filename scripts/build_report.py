@@ -370,7 +370,7 @@ def build_html() -> str:
       <p><strong>Primary Official Text Examined:</strong> The official Gazette compilation of the <em>Supreme Court Rules, 2013</em> published on <span class="mono">sci.gov.in</span> (principal Notification G.S.R. 368(E) dt. 27.05.2014, pub. 29.05.2014, w.e.f. 19.08.2014 vide G.S.R. 367(E), PDF pp. 1–96; Circular F.No.122/Judl.2014 dt. 19.08.2014, PDF p. 106; and G.S.R. 670(E) dt. 17.09.2019, pub. 18.09.2019, PDF pp. 107–109; excluding separate allied rules on pp. 97–105; SHA-256: <span class="hash">{scr_sha}</span>).</p>
       <p><strong>Amending Gazettes &amp; Related Official Texts Consulted:</strong> All five subsequent official Gazette of India notifications amending the 2013 Rules—G.S.R. 457(E) (16/29.07.2024), G.S.R. 688(E) (05/06.11.2024), G.S.R. 163(E) (07.03.2025), G.S.R. 240(E) (21.04.2025), and G.S.R. 385(E) (14.06.2025)—together with official copies of the Constitution of India and Central Acts cited in the Rules (BNSS 2023, BNS 2023, BSA 2023, Consumer Protection Act 2019, and Income-tax Act 2025).</p>
       <p><strong>Extent of Examination:</strong> All {counts["parts"]} Parts, all {counts["orders"]} Orders (Orders I to LVII), all {counts["rules"]} operative Rules, all {counts["schedules"]} Schedules, all {counts["forms"]} prescribed Forms (Nos. 1 to 30), all {counts["amending_gsrs"]} amending Gazette notifications (2014–2025), and every internal and statutory cross-reference appearing therein.</p>
-      <p><strong>Standard of Candour:</strong> Each observation is plainly labelled to distinguish facts proved by mathematical formal logic or verified directly on official printed pages from questions of legal construction resting wholly within the wisdom of the Hon'ble Court.</p>
+      <p><strong>Standard of Candour:</strong> Each observation is candidly labelled to distinguish (i) mathematical or logical consequences proved by Lean 4 from explicitly encoded, quote-checked rules, (ii) deterministic cross-checks across indexed tables, (iii) facts directly visible on official printed pages, and (iv) questions of legal construction resting wholly within the wisdom of the Hon'ble Court.</p>
       <p><strong>Public Verification Repository:</strong> <a href="https://github.com/advocu/lean-supreme-court-rules-2013">https://github.com/advocu/lean-supreme-court-rules-2013</a></p>
     </div>
   </div>
@@ -386,9 +386,9 @@ def build_html() -> str:
 
 <p class="salutation">May it please Your Lordships,</p>
 
-<p>With the profoundest respect and humility, the undersigned begs leave to lay before the Hon'ble Committee for Supreme Court Rules an independent, line-by-line textual, statutory, and formal-logic study of the <strong>Supreme Court Rules, 2013</strong>, traced across the principal 2014 Gazette text and every amending Gazette of India notification issued up to December 2026 (most recently G.S.R. 385(E) dated 14th June, 2025, effective 14th July, 2025). Before placing specific observations for Your Lordships' gracious consideration, it is respectfully submitted how this endeavour was conceived and what instrument of inquiry it employs.</p>
+<p>With the profoundest respect and humility, the undersigned begs leave to lay before the Hon'ble Committee for Supreme Court Rules an independent, line-by-line textual, statutory, and formal-logic study of the <strong>Supreme Court Rules, 2013</strong>, traced across the principal 2014 Gazette text and every amending Gazette of India notification checked up to <strong>17 December 2026</strong> (most recently G.S.R. 385(E) dated 14th June, 2025, effective 14th July, 2025). Before placing specific observations for Your Lordships' gracious consideration, it is most respectfully submitted how this endeavour was conceived and what instrument of inquiry it employs.</p>
 
-<p><strong>What Lean Is:</strong> In modern computer science and pure mathematics, <em>Lean</em> (specifically Lean 4) is an open-source formal theorem prover and mathematical verification language. Unlike ordinary keyword-search tools that merely scan text, Lean requires rules, numerical thresholds, bench-strength bounds, pre-deposit caps, and cross-references to be expressed as exact logical propositions and checked step by step by an independent mathematical proof kernel. Every step in a Lean verification must follow strictly from explicitly stated definitions and verbatim quoted text; no hidden leap or unverified assumption can pass unnoticed. Formal logic can never—and must never—supplant the constitutional wisdom, equity, and purposive interpretation of the Hon'ble Supreme Court; rather, it serves as an impartial mirror through which drafting oversights, self-referential clauses, broken amendment splices, and statutory mismatches can be brought quietly into view.</p>
+<p><strong>What Lean Is:</strong> In modern computer science and pure mathematics, <em>Lean</em> (specifically Lean 4) is an open-source formal theorem prover and mathematical verification language. Unlike ordinary keyword-search tools that merely scan text, Lean requires rules, numerical thresholds, bench-strength bounds, and pre-deposit formulas to be expressed as exact logical propositions and checked step by step by an independent mathematical proof kernel. Lean does not read PDF documents directly; rather, every rule encoded into Lean is independently anchored to the official printed record by automated byte-for-byte quotation checks and visual inspection of rendered Gazette page images. Formal logic can never—and must never—supplant the constitutional wisdom, equity, and purposive interpretation of the Hon'ble Supreme Court; rather, it serves as an impartial mirror through which drafting oversights, internal contradictions, broken amendment splices, and statutory mismatches may be humbly brought to notice.</p>
 
 <p><strong>Inspiration from Recent International Legal Informatics:</strong> The immediate inspiration for this study arose from a landmark project undertaken by <em>LexFina</em>, a legal-informatics group that translated foundational United States legal instruments—including the Constitution of the United States, the United States Code, and the Code of Federal Regulations (comprising roughly 300,000 sections, 2.6 million subdivisions, and over 1.2 million statutory cross-references)—into Lean formal logic. Subjecting enacted text to mathematical cross-checking surfaced thousands of previously unnoticed mechanical discrepancies, impossible chronological brackets, and overlapping timelines, illustrating how formal verification can assist legislative and rule-making precision.</p>
 
@@ -470,7 +470,7 @@ def build_html() -> str:
       <td>Order VIII, Rule 9(3)</td>
       <td>p. 14 / 14</td>
       <td>Pending-matter Court-fee deficiency clause prescribes <em>"the procedure prescribed by sub-rule (3)"</em>—a reflexive loop to itself.</td>
-      <td><span class="badge t1">Formal Logic Check (T1)</span></td>
+      <td><span class="badge t2">Computer Cross-Check (T2)</span></td>
     </tr>
     <tr>
       <td><strong>SC-02</strong></td>
@@ -518,7 +518,7 @@ def build_html() -> str:
       <td><strong>SC-08</strong></td>
       <td>Order XXIV &amp; Third Sch. Part II Entry 8</td>
       <td>pp. 35–36, 64</td>
-      <td>Cites repealed Consumer Protection Act, 1986; Rule 3(iii) Rs. 50,000 cap falls strictly below s. 67 CPA 2019 mandatory 50% deposit for awards &gt; Rs. 1,00,000.</td>
+      <td>Cites repealed Consumer Protection Act, 1986; Rule 3(iii) Rs. 50,000 cap falls strictly below s. 67 CPA 2019 mandatory 50% deposit for awards &ge; Rs. 1,00,002 (&gt; Rs. 1,00,000 exact 50%).</td>
       <td><span class="badge t1">Formal Logic Check (T1)</span><br/><span class="note-small">(Statute: T3)</span></td>
     </tr>
     <tr>
@@ -546,8 +546,8 @@ def build_html() -> str:
       <td><strong>SC-12</strong></td>
       <td>2019–2025 Amending Gazettes &amp; sci.gov.in</td>
       <td>2019–2025 Gazettes</td>
-      <td>Three 2025 G.S.R.s share identical short title; G.S.R. 385(E) omits G.S.R. 240(E) from footnote; G.S.R. 163(E) absent on <em>sci.gov.in</em>; G.S.R. 688(E) <em>"on the Official Gazette"</em> &amp; omitted <em>"or holidays"</em>; 1-day digital-signature lag.</td>
-      <td><span class="badge t1">Formal Logic Check (T1)</span><br/><span class="note-small">(Text/Date: T3/T4)</span></td>
+      <td>Three 2025 G.S.R.s share identical short title; G.S.R. 385(E) omits G.S.R. 240(E) from footnote; G.S.R. 163(E) absent on <em>sci.gov.in</em>; G.S.R. 688(E) <em>"on the Official Gazette"</em> &amp; holiday asymmetry; 1-day digital-signature lag.</td>
+      <td><span class="badge t2">Computer Cross-Check (T2)</span><br/><span class="note-small">(Text/Date: T3/T4)</span></td>
     </tr>
     <tr>
       <td><strong>SC-13</strong></td>
@@ -574,11 +574,11 @@ def build_html() -> str:
   <tbody>
     <tr>
       <td><span class="badge t1">Formal Logic Check (T1)</span></td>
-      <td>Proven step by step by the Lean 4.33.0 mathematical proof kernel directly from verbatim printed text, without external assumptions (zero <code>sorry</code>, zero custom axioms).</td>
+      <td>Arithmetic inequality or logical vacuity proved unconditionally by the Lean 4.33.0 kernel from explicitly encoded bounds and definitions (with source fidelity verified independently by the Python Quote Gate and page inspection).</td>
     </tr>
     <tr>
       <td><span class="badge t2">Computer Cross-Check (T2)</span></td>
-      <td>Mechanically verified across the complete indexed tables of all 57 Orders, 535 Rules, 4 Schedules, 30 Forms, and 6 amending Gazettes, with every rule stated plainly.</td>
+      <td>Mechanically verified across the complete indexed tables of all 57 Orders, 535 Rules, 4 Schedules, 30 Forms, and 6 amending Gazettes (including finite table and structural checks encoded in Lean 4 and Python).</td>
     </tr>
     <tr>
       <td><span class="badge t3">Apparent in Text (T3)</span></td>
@@ -601,13 +601,13 @@ def build_html() -> str:
 <div class="finding">
   <div class="finding-head">
     <div class="finding-title">SC-01: Self-Referential Procedural Loop in Order VIII, Rule 9(3)</div>
-    <span class="badge t1">Formal Logic Check (T1)</span>
+    <span class="badge t2">Computer Cross-Check (T2)</span>
   </div>
   <div class="finding-meta">Provision: <strong>Order VIII, Rule 9(3)</strong> | Source: <em>Supreme Court Rules, 2013</em> (G.S.R. 368(E)), PDF/Printed p. 14</div>
   <blockquote>"9. (3) When a declaration has been recorded under sub-rule (2) and if that relates to a matter pending before the Court the procedure prescribed by sub-rule (3) shall be followed; if it relates to the proceedings which have already been disposed of, the Registrar shall, if the deficiency is not made good within three months of the declaration made, forward a requisition for the recovery of the same to the Central Government..."</blockquote>
-  <p><span class="field-label">Submission:</span> Rule 9 contains only three sub-rules—(1) superintendence, (2) recording a declaration of Court-fee deficiency, and (3) itself. Directing that <em>"the procedure prescribed by sub-rule (3) shall be followed"</em> creates a circular reference defining no pending-matter procedure at all (whereas Rule 8(4) and Third Schedule Part II clause 4 govern calling upon the party within three months and placing an Office Report before the Court). Formal verification in Lean 4 establishes this reflexive circularity directly from the printed text without external assumptions.</p>
-  <p><span class="field-label">Scope of observation:</span> Strictly verifies the reflexive citation on the printed page; the Registry's practical recourse to Rule 8(4) or Third Schedule Part II clause 4 is not doubted.</p>
-  <div class="draft-box"><span class="field-label">Humble suggestion:</span> Substitute <em>"the procedure prescribed by sub-rule (4) of rule 8 (and Part II of the Third Schedule)"</em> for <em>"the procedure prescribed by sub-rule (3)"</em>.</div>
+  <p><span class="field-label">Submission:</span> It is most respectfully submitted that Rule 9 contains only three sub-rules—(1) superintendence, (2) recording a declaration of Court-fee deficiency, and (3) itself. Directing that <em>"the procedure prescribed by sub-rule (3) shall be followed"</em> creates a circular reference defining no pending-matter procedure (whereas Rule 8(4) and Third Schedule Part II clause 4 govern calling upon the party within three months and placing an Office Report before the Court). Structural table verification confirms this reflexive citation against Order VIII, Rules 8 and 9.</p>
+  <p><span class="field-label">Scope of observation:</span> Strictly notes the reflexive sub-rule citation on the printed page; the Registry's established recourse to Rule 8(4) or Third Schedule Part II clause 4 is not doubted.</p>
+  <div class="draft-box"><span class="field-label">Humble suggestion:</span> For Your Lordships' kind consideration, substitute <em>"the procedure prescribed by sub-rule (4) of rule 8 (and Part II of the Third Schedule)"</em> for <em>"the procedure prescribed by sub-rule (3)"</em>.</div>
 </div>
 
 <div class="finding">
@@ -665,7 +665,7 @@ def build_html() -> str:
   <div class="finding-meta">Provisions: <strong>Order XXIV, Heading, rr. 1, 3(iii), 8 &amp; Third Sch. Part II Entry 8</strong> | Source: PDF pp. 35–36, 64; Act 35 of 2019 pp. 28, 39</div>
   <blockquote><strong>Order XXIV, r. 3(iii) (p. 35):</strong> "...a Bank draft for <u>rupees fifty thousand or fifty percent of the amount whichever is less</u>, required to be paid by the person intending to appeal..."<br/>
   <strong>Consumer Protection Act, 2019, s. 67 (2nd Proviso):</strong> "...no appeal by a person who is required to pay any amount in terms of an order of the National Commission shall be entertained by the Supreme Court <u>unless that person has deposited fifty per cent. of that amount</u>..."</blockquote>
-  <p><span class="field-label">Submission:</span> The Consumer Protection Act, 1986 stood repealed by Section 107(1) of the <strong>Consumer Protection Act, 2019 (35 of 2019)</strong> (w.e.f. 20.07.2020), replacing s. 21(a)(i) and s. 23 with <strong>ss. 58(1)(a)(i)–(ii) and 67</strong>. Crucially, s. 67 mandates a <strong>50% pre-deposit without any Rs. 50,000 upper cap</strong>. Formal arithmetic verification proves that for every award exceeding Rs. 1,00,000, the Rule's Rs. 50,000 cap falls strictly below Parliament's statutory mandate (under Art. 145(1), Rules are <em>"Subject to the provisions of any law made by Parliament"</em>).</p>
+  <p><span class="field-label">Submission:</span> The Consumer Protection Act, 1986 stood repealed by Section 107(1) of the <strong>Consumer Protection Act, 2019 (35 of 2019)</strong> (w.e.f. 20.07.2020), replacing s. 21(a)(i) and s. 23 with <strong>ss. 58(1)(a)(i)–(ii) and 67</strong>. Crucially, s. 67 mandates a <strong>50% pre-deposit without any Rs. 50,000 upper cap</strong>. Lean 4 arithmetic verification proves that for every award of <strong>Rs. 1,00,002 or more</strong> (and by 50 paise at Rs. 1,00,001 under exact 50% division, whereas integer half of Rs. 1,00,001 rounds to Rs. 50,000), the Rule's Rs. 50,000 ceiling falls strictly below Parliament's statutory mandate (under Art. 145(1), Rules are <em>"Subject to the provisions of any law made by Parliament"</em>).</p>
   <div class="draft-box"><span class="field-label">Humble suggestion:</span> Update Order XXIV and Third Schedule Part II Entry 8 to cite the <em>Consumer Protection Act, 2019 (35 of 2019)</em> (ss. 58(1)(a) &amp; 67) and align Rule 3(iii) with the statutory 50% pre-deposit.</div>
 </div>
 
@@ -735,14 +735,14 @@ def build_html() -> str:
 
 <div class="finding">
   <div class="finding-head">
-    <div class="finding-title">SC-12: 2025 Gazette Short-Title Collisions, Omitted Footnote, Signature Lag &amp; "or holidays" Gap</div>
-    <span class="badge t1">Formal Logic Check (T1)</span>
+    <div class="finding-title">SC-12: 2025 Gazette Short-Title Collisions, Omitted Footnote, Signature Lag &amp; Holiday Asymmetry</div>
+    <span class="badge t2">Computer Cross-Check (T2)</span>
   </div>
   <div class="finding-meta">Sources: <strong>G.S.R. 670(E), 457(E), 688(E), 163(E), 240(E), 385(E)</strong> (2019–2025 Gazettes)</div>
   <blockquote><strong>G.S.R. 163(E) (07.03.2025), 240(E) (21.04.2025) &amp; 385(E) (14.06.2025):</strong> "1. (1) These rules may be called the <u>Supreme Court (Amendment) Rules, 2025</u>."<br/>
   <strong>G.S.R. 688(E) (05.11.2024), r. 1(2) &amp; Item 4:</strong> "...publication <u>on</u> the Official Gazette." | "In Order VI of said rules, <u>in rule 6,for rule 6,</u> (a) ... 'During the partial Court <u>Working</u> days, the Judge'..."</blockquote>
-  <p><span class="field-label">Submission:</span> (1) All three 2025 amending notifications carry the exact same short title, omitting <em>(Second Amendment)</em> and <em>(Third Amendment)</em>; (2) <strong>G.S.R. 385(E)</strong>'s footnote omits <strong>G.S.R. 240(E)</strong>, and earlier footnotes vary between 27th/29th May 2014 and 16th/29th July 2024; (3) <code>sci.gov.in</code> omits <strong>G.S.R. 163(E)</strong> despite hosting G.S.R. 240(E) made under it; (4) <strong>G.S.R. 688(E)</strong> prints <em>"on the Official Gazette"</em>, duplicates <em>"in rule 6,for rule 6"</em>, and drops <em>"or holidays"</em> in Order VI r. 6 and Order XXXVIII r. 1; and (5) G.S.R. 670(E) (pub. 18.09.2019, signed 19.09.2019), G.S.R. 457(E) (pub. 29.07.2024, signed 30.07.2024), and G.S.R. 688(E) (pub. 06.11.2024, signed 07.11.2024) show a 1-day post-dated digital signature lag.</p>
-  <div class="draft-box"><span class="field-label">Humble suggestion:</span> Upload G.S.R. 163(E) to <em>sci.gov.in</em>, number future same-year amendments sequentially, restore <em>"or holidays"</em> in Order VI r. 6 &amp; Order XXXVIII r. 1, and publish an official consolidated edition.</div>
+  <p><span class="field-label">Submission:</span> (1) All three 2025 amending notifications carry the exact same short title, omitting <em>(Second Amendment)</em> and <em>(Third Amendment)</em>; (2) <strong>G.S.R. 385(E)</strong>'s footnote omits <strong>G.S.R. 240(E)</strong>, and earlier footnotes vary between 27th/29th May 2014 and 16th/29th July 2024; (3) <code>sci.gov.in</code> omits <strong>G.S.R. 163(E)</strong> despite hosting G.S.R. 240(E) made under it; (4) <strong>G.S.R. 688(E)</strong> prints <em>"on the Official Gazette"</em>, duplicates <em>"in rule 6,for rule 6"</em>, and replaces <em>"vacation"</em> with <em>"partial Court working days"</em> in Order VI r. 6 and Order XXXVIII r. 1 without adding <em>"or holidays"</em> (unlike Order II rr. 3 and 6), leaving Christmas/holiday single-Judge coverage as a question for construction (T4); and (5) G.S.R. 670(E) (pub. 18.09.2019, signed 19.09.2019), G.S.R. 457(E) (pub. 29.07.2024, signed 30.07.2024), and G.S.R. 688(E) (pub. 06.11.2024, signed 07.11.2024) bear digital signatures dated one day after publication.</p>
+  <div class="draft-box"><span class="field-label">Humble suggestion:</span> For Your Lordships' kind consideration, upload G.S.R. 163(E) to <em>sci.gov.in</em>, number future same-year amendments sequentially, clarify <em>"or holidays"</em> in Order VI r. 6 &amp; Order XXXVIII r. 1 if intended, and publish an official consolidated edition.</div>
 </div>
 
 <div class="finding">
@@ -763,7 +763,7 @@ def build_html() -> str:
 <!-- ==================== SECTION 6: COMPREHENSIVE LANGUAGE REVIEW ==================== -->
 <h1>6. Comprehensive Line-by-Line Language Review: Grammatical, Syntactical &amp; Structural Inconsistencies</h1>
 
-<p>In addition to the thirteen primary observations in Sections 4–5, a complete page-by-page reading of all 96 principal pages, the 2014 Circular (p. 106), and all six amending Gazettes (2019–2025) surfaced a distinct body of grammatical, syntactical, cross-reference, copy-paste, and structural slips (catalogued in full in the accompanying detailed review notes, <em>Language-and-Structural-Review.md</em>, and verified directly on rendered PNG images).</p>
+<p>In addition to the thirteen primary observations in Sections 4–5, a complete page-by-page reading of all 96 principal pages, the 2014 Circular (p. 106), and all six amending Gazettes (2019–2025) surfaced a distinct body of grammatical, syntactical, cross-reference, copy-paste, and structural slips (catalogued in full in Folder 05 — Detailed Notes of the accompanying digital record and verified directly on official printed pages).</p>
 
 <h2>6.1 Direct Rule Contradictions &amp; Substantive Textual Omissions</h2>
 <table>
@@ -802,8 +802,8 @@ def build_html() -> str:
     </tr>
     <tr>
       <td><strong>Order VI, r. 6 &amp; Order XXXVIII, r. 1</strong><br/><span class="note-small">G.S.R. 688(E) items 4–5</span></td>
-      <td>Drop winter/Christmas <em>"or holidays"</em> while Order II rr. 3 &amp; 6 retain <em>"or holidays"</em> alongside <em>"partial Court working days"</em>.</td>
-      <td>Add <em>"or holidays"</em> in both provisions.</td>
+      <td>Replace <em>"vacation"</em> with <em>"partial Court working days"</em> without adding <em>"or holidays"</em>, unlike Order II rr. 3 &amp; 6 (question of construction, T4).</td>
+      <td>Clarify <em>"or holidays"</em> if intended in both provisions.</td>
     </tr>
   </tbody>
 </table>
@@ -863,11 +863,11 @@ def build_html() -> str:
 <ul>
   <li><strong>NF-01 — Complete Order Cross-Reference Integrity (All 57 Orders, 77 Citations):</strong> Every <code>Order &lt;Roman&gt;</code> citation across all 535 Rules and 30 Forms resolves cleanly to an existing Order (I–LVII) or CPC First Schedule Order. Zero citations to omitted or non-existent Orders.</li>
   <li><strong>NF-02 — Defect-Removal &amp; Re-Filing Timelines (Order III r. 8(vii) Proviso vs. Order V rr. 1(20) &amp; 2(32) vs. Order VIII r. 6(3), pp. 4, 9–10, 14):</strong> Checked for conflict among 28 days, 60 days, and 90 days. Confirmed complementary (formally proved in Lean 4 to partition re-filing authority without overlap): 28 days for scrutiny defect cure; Registrar condones re-filing delay &le; 60 days; Chamber Judge hears delay &gt; 60 days; and 90 days triggers mandatory Office Report on default before the Chamber Judge.</li>
-  <li><strong>NF-03 — Order XVIII, Rule 10 (p. 22):</strong> Raw OCR misread <code>"rule 8"</code> as <code>"rule I"</code>. Direct visual inspection of <code>page-022.png</code> confirmed the Gazette prints <em>"under rule 8 or rule 9"</em>—completely sound.</li>
-  <li><strong>NF-04 — Order XIX, Rule 36 Proviso (G.S.R. 670(E) Item 5(e), p. 108):</strong> Verified on <code>page-009.png</code> that <em>"rule 1(30) of Order V"</em> exists (pre-final hearing certification)—sound.</li>
-  <li><strong>NF-05 — Order XL, Rule 5(7) (p. 44):</strong> Raw OCR printed <code>"rules 12 to IS"</code>; visual inspection of <code>page-044.png</code> confirmed <em>"rules 12 to 15 of Order XIX"</em>—sound.</li>
-  <li><strong>NF-06 — Order LV, Rules 6 &amp; 7 (p. 57):</strong> Raw OCR displaced rule number <code>7.</code>; visual inspection of <code>page-057.png</code> confirmed Rules 6 and 7 are intact and properly numbered—sound.</li>
-  <li><strong>NF-07 — Order LVI, Part I, Item 15 (p. 58):</strong> Verified on <code>page-056.png</code> that <em>"Rule 5, Order LIII of these Rules"</em> accurately points to affidavits of service—sound.</li>
+  <li><strong>NF-03 — Order XVIII, Rule 10 (p. 22):</strong> Raw OCR misread <code>"rule 8"</code> as <code>"rule I"</code>. Direct visual inspection of the printed Gazette (PDF/Printed p. 22) confirmed the text reads <em>"under rule 8 or rule 9"</em>—completely sound.</li>
+  <li><strong>NF-04 — Order XIX, Rule 36 Proviso (G.S.R. 670(E) Item 5(e), p. 108 → Order V, p. 9):</strong> Checked the 2019 citation to <em>"rule 1(30) of Order V"</em> directly on PDF/Printed p. 9 and confirmed Order V, Rule 1(30) exists (pre-final hearing certification)—sound.</li>
+  <li><strong>NF-05 — Order XL, Rule 5(7) (p. 44):</strong> Raw OCR printed <code>"rules 12 to IS"</code>; visual inspection of PDF/Printed p. 44 confirmed <em>"rules 12 to 15 of Order XIX"</em>—sound.</li>
+  <li><strong>NF-06 — Order LV, Rules 6 &amp; 7 (p. 57):</strong> Raw OCR displaced rule number <code>7.</code>; visual inspection of PDF/Printed p. 57 confirmed Rules 6 and 7 are intact and properly numbered—sound.</li>
+  <li><strong>NF-07 — Order LVI, Part I, Item 15 (p. 58 → Order LIII, p. 56):</strong> Checked directly on PDF/Printed p. 56 that <em>"Rule 5, Order LIII of these Rules"</em> accurately points to affidavits of service—sound.</li>
   <li><strong>NF-08 — Order II Sequence (G.S.R. 457(E) &rarr; 688(E) &rarr; 385(E)):</strong> Confirmed that G.S.R. 385(E) (14.06.2025, w.e.f. 14.07.2025) cleanly aligns Order II rr. 1–3 with G.S.R. 688(E)'s <em>"partial Court working days"</em> terminology and 95-day ceiling.</li>
 </ul>
 
@@ -879,8 +879,8 @@ def build_html() -> str:
 <ol>
   <li><strong>Official Source Fingerprinting:</strong> All 12 official PDFs obtained from <span class="mono">sci.gov.in</span>, <span class="mono">egazette.gov.in</span>, and <span class="mono">legislative.gov.in</span> were recorded with SHA-256 fingerprints before text extraction.</li>
   <li><strong>Complete Structural Index &amp; Cross-Reference Audit:</strong> Automated scripts indexed all 9 Parts, 57 Orders, 535 Rules, 4 Schedules, 30 Forms, and 6 amending Gazettes, checking all 77 Order cross-references and visually inspecting rendered PNG page images of the 2014 scanned Gazette.</li>
-  <li><strong>Byte-for-Byte Quote &amp; Planted-Error Mutation Gates:</strong> All <strong>55/55</strong> canonical verbatim facts passed automated quote verification against exact PDF and printed pages (born-digital exact text match plus visually verified scanned-page transcription anchored to raw OCR tokens). To test detector reliability, <strong>135 deliberate errors</strong> (altered words, shifted PDF/printed pages, semantic swaps, Lean desyncs, SHA-256 corruption) were planted and <strong>135/135 were rejected</strong> alongside <strong>1/1</strong> clean control pass.</li>
-  <li><strong>Formal Machine-Checked Logic (Lean 4.33.0) &amp; Clean Isolated Rebuild:</strong> The Lean 4 project built cleanly from scratch in a fresh isolated temporary directory with zero errors, zero warnings, zero <code>sorry</code>, zero forbidden tokens, and <strong>{thm_count}/{thm_count} public theorems</strong> verified to depend exclusively on standard Lean axioms (<span class="mono">propext</span>, <span class="mono">Classical.choice</span>, <span class="mono">Quot.sound</span>).</li>
+  <li><strong>Byte-for-Byte Quote &amp; Planted-Error Mutation Gates:</strong> Lean 4 does not ingest PDF files directly; fidelity between the official PDFs and the encoded facts was enforced independently by automated Python quote verification across all <strong>55/55</strong> canonical facts (born-digital exact text match against Gazette and Central Act PDFs, plus visually verified page-by-page transcriptions anchored to raw OCR tokens for the scanned 2014 Gazette). To test detector reliability, <strong>135 deliberate errors</strong> (altered words, shifted PDF/printed pages, semantic swaps, Lean desyncs, SHA-256 corruption) were planted and <strong>135/135 were rejected</strong> alongside <strong>1/1</strong> clean control pass.</li>
+  <li><strong>Formal Machine-Checked Logic (Lean 4.33.0) &amp; Clean Isolated Rebuild:</strong> The Lean 4 project built cleanly from scratch in a fresh isolated temporary directory with zero errors, zero warnings, zero <code>sorry</code>, zero forbidden tokens, and <strong>{thm_count}/{thm_count} public theorems</strong> (comprising quantified arithmetic/logical proofs for SC-02, SC-03, SC-08, NF-02 and deterministic finite table cross-checks for SC-01, SC-04–SC-06, SC-09–SC-12) verified to depend exclusively on standard Lean axioms (<span class="mono">propext</span>, <span class="mono">Classical.choice</span>, <span class="mono">Quot.sound</span>).</li>
 </ol>
 
 <p><strong>Candid Disclosure of AI Assistance (Google Antigravity):</strong> In preparing the text-indexing scripts, Lean 4 formalisation, and editorial formatting, the author utilised AI-assisted engineering via <em>Google Antigravity</em>. Because submissions to the Hon'ble Supreme Court demand absolute fidelity to the printed record, no AI-generated statement was taken on trust: every formal proof was independently verified by the deterministic Lean 4.33.0 proof kernel, every quoted rule and footnote was checked against the official PDFs and rendered PNG page images, and all legal classification and drafting suggestions remain solely the responsibility of <strong>Suyash Verma</strong>.</p>
@@ -917,7 +917,7 @@ def build_html() -> str:
 </ul>
 
 <h2>D. Accompanying Digital Record (Pendrive) &amp; Public Verification Repository</h2>
-<p>Respectfully enclosed herewith is a standalone, pendrive-ready digital archive (<code>pendrive_submission/</code>) organised into five clearly labelled folders: <code>01_Report/</code> (this PDF Report and HTML source); <code>02_Official_Sources/</code> (all 12 downloaded official PDFs and <code>SHA256SUMS.txt</code>); <code>03_Lean_Formal_Verification/</code> (the complete Lean 4.33.0 project and build guide); <code>04_Verification_Scripts_and_Audit_Data/</code> (structural indexer, quote gate, 135-mutant test suite, axiom checker, and JSON ledgers); and <code>05_Detailed_Notes/</code> (line-by-line review notes, verified non-findings log, and working consolidated diff log), accompanied by <code>00_START_HERE.txt</code>.</p>
+<p>Respectfully enclosed herewith is a standalone, pendrive-ready digital archive organised into five clearly labelled folders: <code>01_Report/</code> (this PDF Report and HTML source); <code>02_Official_Sources/</code> (all 12 downloaded official PDFs and <code>SHA256SUMS.txt</code>); <code>03_Lean_Formal_Verification/</code> (the complete Lean 4.33.0 project and build guide); <code>04_Verification_Scripts_and_Audit_Data/</code> (structural indexer, quote gate, 135-mutant test suite, axiom checker, and JSON ledgers); and <code>05_Detailed_Notes/</code> (line-by-line review notes, verified non-findings log, and working consolidated diff log), accompanied by <code>00_START_HERE.txt</code>.</p>
 <p>The complete open-source verification repository is publicly available at:<br/>
 <a href="https://github.com/advocu/lean-supreme-court-rules-2013">https://github.com/advocu/lean-supreme-court-rules-2013</a></p>
 
