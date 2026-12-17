@@ -12,7 +12,7 @@ Every entry below was verified directly on the rendered PNG page images (`corpus
 
 | ID | Provision & PDF Page | Verbatim Text / Issue | Nature & Impact |
 |---|---|---|---|
-| L-01 | **Order VIII, r. 9(3)** (p. 14) | `if that relates to a matter pending before the Court the procedure prescribed by sub-rule (3) shall be followed;` | **Self-referential circular citation** (also **SC-01**, T2): `r. 9(3)` prescribes no pending-matter procedure and points to itself instead of `r. 8(4)` / Third Schedule Part II cl. 4. |
+| L-01 | **Order VIII, r. 9(3)** (p. 14) | `if that relates to a matter pending before the Court the procedure prescribed by sub-rule (3) shall be followed;` | **Self-referential circular citation** (also **SC-01**, T2): `r. 9(3)` prescribes no pending-matter procedure and points to itself instead of **Third Schedule, Part II, clause 4** (which prescribes placing an Office Report before the Court; `r. 8(4)` governs only pre-acting Court-fee questions and the three-month call). |
 | L-02 | **Order XLVI, r. 7(ii)** (p. 48) vs. **rr. 28, 35** (p. 50) | r. 7(ii): `in the case of Vice-Presidential election, by twenty or more electors` vs. rr. 28 & 35: `in the case of Vice-Presidential election another ten electors` | **Direct internal contradiction** (also **SC-02**, T1): `20` vs `10` electors for Vice-Presidential election petitions; `10` matches s. 14A(1)(b) of the 1952 Act. |
 | L-03 | **Order XI, r. 7** (p. 16) | `notwithstanding that it is made in an appeal or other proceeding in which a substantial question of law as to the interpretation of the Constitution is raised, may be heard and decided by a Bench of not less than five Judges.` | **Inverted bench-strength condition** (also **SC-03**, T1): `not less than five Judges` negates the `notwithstanding` concession (contrast `less than five Judges` in Order XXXVIII r. 1(2)). |
 | L-04 | **Order XIX, r. 8(ii)** (p. 23 + G.S.R. 670(E) item 5(a), p. 108) | Principal text: `unless otherwise ordered by the Court transmit to the Court` + 2019 substitution of `transmit to the Court` → `if specifically ordered by the Court, transmit to the Court` | **Self-contradictory double condition** on splicing: `"unless otherwise ordered by the Court if specifically ordered by the Court, transmit to the Court"`. |
@@ -52,7 +52,6 @@ Every entry below was verified directly on the rendered PNG page images (`corpus
 - **Order XIV, rr. 3–4 (p. 18):** `lodgement schedule` immediately followed by `lodgment schedule` in the next sentence.
 - **Order XV, r. 1(2) (p. 19):** `Where respondent appears` (missing `the`).
 - **Order XVIII, r. 1(b) (p. 21):** `for the cost of respondent` (missing `the`).
-- **Order XIX, r. 12(1) (p. 24):** printed `12. (i)` instead of `12. (1)` before `(2)`; **r. 11(2) (p. 24):** `Court appealed from of of the English transcript` (duplicated preposition `of of`, confirmed directly on `page-024.png`).
 - **Order XX, r. 5(3) (`G.S.R. 670(E)` item 6, p. 108):** `sentence of life imprisonment of death penalty` (`of` instead of `or`).
 - **Order XXII, r. 9 (p. 34):** `time,say,` (missing space).
 - **Order XXIII, r. 1 (p. 34):** `communicated to aggrieved person` (missing `the`); **r. 3 (p. 34):** `demy-foolscape size,or` (`foolscape` misspelling + missing space); **G.S.R. 670(E) item 8 (p. 108):** omits `(a)` before `(b)`.
@@ -61,7 +60,7 @@ Every entry below was verified directly on the rendered PNG page images (`corpus
 - **Order XXXIII (p. 39):** `shall, apply` (stray comma between auxiliary and verb).
 - **Order XXXIV, r. 4 (p. 39):** `certified copy of the handscript.` (`handscript` instead of `transcript`).
 - **Order XLIII, r. 1 (p. 45):** `of reference from the President ... or from Governor` (missing `a` and `the`).
-- **Order XLVIII, r. 1 (p. 51):** `'Rupa Ashok Hurrah v. Ashok Hurrah and Ors.'` (misspells `Hurra` as `Hurrah`); **r. 2(2):** `certificate of the Senior Advocate`; **r. 3:** `within reasonable time`.
+- **Order XLVIII, r. 1 (p. 51):** `'Rupa Ashok Hurrah v. Ashok Hurrah and Ors.'` (misspells `Hurra` as `Hurrah`); **r. 2(2):** `certificate of the Senior Advocate`.
 - **Order L, r. 17 (p. 53):** `under article 143 and 317(1)` (`article` singular); **r. 21 (p. 53):** `the Schedule II` (vs `Second Schedule` in r. 22).
 - **Order LII, r. 1 (p. 55):** `Every writ, summons, orders, warrant` (`orders` plural).
 - **Order LIII, r. 3 (p. 56):** `or acknowledge the service of, notice` (stray comma) and `registered /Speed Post A.D.`.

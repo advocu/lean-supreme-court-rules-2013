@@ -30,7 +30,7 @@ Because `sci.gov.in` publishes the 2014 scanned Gazette stitched with the 19.08.
 3. **Item 4 (Order XIII, r. 3):** Directs that *"`after` the words 'an advocate-on-record', the words 'or an advocate who argued the matter or an advocate authorized by the Advocates-On-Records in the case' `shall be substituted`"* — **"shall be substituted"** used instead of **"shall be inserted"**, plus plural `"Advocates-On-Records"`.
 4. **Item 5(a) (Order XIX, r. 8(ii)):** Clean substitution; note `"unless otherwise ordered by the Court"` preceding `"transmit to the Court"` creates a double-condition (`"unless otherwise ordered by the Court if specifically ordered by the Court, transmit to the Court"` — tautological/contradictory unless `"unless otherwise ordered by the Court"` was also omitted!).
 5. **Item 5(b) (Order XIX, r. 11(1)):** Searches for `"The record,"` (with comma), whereas PDF p. 24 prints `"The record shall be printed"` (no comma). Exact string match fails.
-6. **Item 5(c) (Order XIX, r. 12(1)):** Clean substitution (ignoring `(i)` vs `(1)` print slip on p. 24).
+6. **Item 5(c) (Order XIX, r. 12(1)):** Clean substitution (`12. (1)` verified on 400-DPI scan of p. 24).
 7. **Item 5(d) (Order XIX, r. 32(1)):** Misspells search target `"authenticaton of the record,"` (`authentication` on PDF p. 26). Exact string match fails.
 8. **Item 5(e) (Order XIX, r. 36):** Clean insertion of proviso citing `rule 1(30) of Order V` (verified sound on PDF p. 9).
 9. **Item 6 (Order XX, r. 5(3)):** Prints `"sentence of life imprisonment of death penalty"` (`of` for `or`).

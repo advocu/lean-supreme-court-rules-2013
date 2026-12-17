@@ -95,8 +95,8 @@ VERIFIED_OVERRIDES = {
     "24": (
         "24 THE GAZETTE OF INDIA: EXTRAORDINARY [PART II-SEC. 3(i)] "
         "11. (1) The record shall be printed in accordance with the rules contained in the First Schedule to these rules and, unless otherwise ordered by the Court, it shall be printed under the supervision of the Registrar of the Court: "
-        "(2) Upon receipt from the Court appealed from of of the English transcript of the record as aforesaid "
-        "12. (i) As soon as the original record of the case is received in the Court, the Registrar shall give notice to the parties "
+        "(2) Upon receipt from the Court appealed from of the English transcript of the record as aforesaid "
+        "12. (1) As soon as the original record of the case is received in the Court, the Registrar shall give notice to the parties "
         "14. Where the respondent objects to the inclusion of a document on the ground that it is not necessary or is irrelevant and the appellant nevertheless insists upon its inclusion, the record as finally printed shall, with a view to subsequent adjustment of cost of and incidental to the printing of the said document, indicate in the index of papers or otherwise the fact that the respondent has objected to the inclusion of the document and that it has been included at the instance of the appellant. "
         "15. Where the appellant objects to the inclusion of a document on the ground that it is not necessary or is irrelevant and the respondent nevertheless insists upon its inclusion, the Registrar, if he is of opinion that the document is not relevant, may direct that the said document be printed separately at the expense of the respondent "
         "16. As soon as the index of the records is settled, the Registrar concerned shall cause an estimate of the costs of the preparation of the record to be prepared and served on the appellant and require him to deposit within thirty days of such service the said amount."
