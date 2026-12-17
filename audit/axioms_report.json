@@ -1,0 +1,115 @@
+{
+  "theorem_count": 23,
+  "theorems": [
+    {
+      "theorem": "SCR2013.Proofs.sc01_order8_rule9_3_self_referential",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc01_pending_procedure_differs_from_rule8_4",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc02_vp_elector_thresholds_differ",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc02_vp_elector_gap_witness",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc02_vp_thresholds_not_equivalent",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc03_order11_rule7_vacuous_notwithstanding",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc03_order38_rule1_2_genuinely_derogates",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc03_order11_and_order38_mutually_exclusive",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc04_preceding_three_of_12_exact",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc04_preceding_three_omits_8_and_includes_11",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc04_rule11_is_legal_aid_not_court_fees",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc05_order19_rule23_misses_rule14_hits_rule16",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc06_gsr670_four_targets_all_fail_exact_match",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc08_predeposit_never_exceeds_statutory",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc08_predeposit_strictly_below_statutory_above_100k",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc09_sc10_all_five_entries_repealed",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc11_four_forms_lack_order_headers",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc11_form29_stale_prefix_and_form28_civil_caption",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc12_2025_short_titles_not_unique",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.sc12_gsr385E_omits_prior_gsr240E",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.nf01_all_57_orders_present",
+      "axioms": []
+    },
+    {
+      "theorem": "SCR2013.Proofs.nf02_defect_windows_strictly_ordered",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "theorem": "SCR2013.Proofs.nf02_refiling_authority_total_partition",
+      "axioms": []
+    }
+  ],
+  "errors": []
+}

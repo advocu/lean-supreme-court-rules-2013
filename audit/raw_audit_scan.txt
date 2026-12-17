@@ -1,0 +1,165 @@
+=== 1. ALL FORM REFERENCES IN ORDERS (pp. 1-59) ===
+[[PAGE 7]]
+.:  the Registrar on an application in the prescribed form made to the Registrar for the purpose: Provided further tha
+[[PAGE 17]]: nticated "copy" may be presented in the prescribed form [Form No. 29] by an advocate-on-record or party in person o
+[[PAGE 17]]: ay be presented in the prescribed form [Form No. 29] by an advocate-on-record or party in person or may be sent
+[[PAGE 18]]: chedule, a challan, in duplicate in the prescribed form, specifying the amount to be paid and the date within which
+[[PAGE 18]]: eupon issue an order for payment in the prescribed form for the amount to be paid in favour of the party entitled t
+[[PAGE 30]]: le 136 of tile Constitution shall be in Form No. 28 appended to the rules. No separate application for interim 
+[[PAGE 30]]:  prayer ifany should be incorporated in Form No. 28. (b) Alongwith the petition, list of dates in chronological
+[[PAGE 33]]: cost of the State, a ccrtlficate in the preSCrIbed form indicating therein the name of the said Advocate engaged at
+
+=== 2. ALL 'ORDER <ROMAN>' CROSS-REFERENCES IN ORDERS & FORMS ===
+Total Order cross-references found: 77
+p.  1: Order I
+p.  8: rule 7 of Order XIX
+p. 10: rule 16 of Order XX
+p. 13: Order XXXII
+p. 16: Order XLVII
+p. 17: Order III
+p. 21: Order XIX
+p. 21: rule 4 of Order XXI
+p. 21: Order XXXIII
+p. 26: Order XXII
+p. 27: Order XVIII
+p. 28: Order XIX
+p. 28: Order XIX
+p. 29: Order XVIII
+p. 31: rule 30 of Order XIX
+p. 31: rule 2 of Order XV
+p. 31: Order XVII
+p. 32: Order XIX
+p. 32: Order XIX
+p. 33: Order XXI
+p. 36: Order XXIX
+p. 38: Order XI
+p. 39: Order XII
+p. 39: Order XVI
+p. 39: Order XVII
+p. 39: Order IX
+p. 39: Order XV
+p. 40: Order XXIII
+p. 40: Order XXIV
+p. 40: Order XXXVI
+p. 42: Order XV
+p. 44: Order XIX
+p. 45: Order LI
+p. 47: Order XIX
+p. 48: Order XIX
+p. 51: Order XLVII
+p. 56: Order XXVI
+p. 57: Order XXVII
+p. 58: Order LIII
+p. 64: Order XLVI
+p. 68: Order IV Rule 13
+p. 69: Order V
+p. 70: Order V Rule 3
+p. 71: Order XI Rule 2
+p. 72: Order VIII Rule 4
+p. 72: Order X
+p. 73: Order XIX Rule 8
+p. 73: Order XIX
+p. 74: Order XIX Rule 9
+p. 75: Order XIX Rule 9
+p. 76: Order XX Rule 16
+p. 76: Order XXII Rule 7(3)
+p. 77: Order XX Rule 5
+p. 78: Order XXVII
+p. 79: Order XXVII, Rule 7
+p. 80: Order XXVI
+p. 81: Order XXXVI
+p. 82: Order XXXVI
+p. 82: Order XLII
+p. 84: Order L, Rule 11
+p. 85: Order LIII
+p. 86: Order LIII, Rule 5
+p. 87: Order L
+p. 88: Order LI
+p. 89: Order LIV
+p. 93: Order XXI Rule 3(1)
+p. 95: Order XIII, Rule 3
+p.107: Order IV
+p.107: Order VI
+p.108: Order XIII
+p.108: Order XIX
+p.108: rule 1(30) of Order V
+p.108: Order XX
+p.108: Order XXI
+p.108: Order XXIII
+p.108: Order XXIV
+p.109: Order XXXVIII
+
+=== 3. ALL STATUTORY REFERENCES (ACT / CODE / SANHITA / CONSTITUTION) ===
+p.  2: Advocates Act, 1961
+p.  2: Chapter III of the Advocates Act, 1961
+p.  2: Government of India Act, 1935
+p.  2: The General Clauses Act, 1897
+p.  4: Advocates Act
+p.  4: Advocates Act, 1961
+p.  6: Ihe Advocales Act, 1961
+p.  6: Probation of Offenders Act, 1958
+p. 11: Indian Majority Act, 1875
+p. 13: Order XXXII of the Code
+p. 14: Court-Fees Act
+p. 22: Enforcement Order, 1954
+p. 22: Limitation Act, 1963
+p. 23: Contempt of Courts Act, 1971
+p. 26: Order XXII of Ihe Code
+p. 28: Contempt of Courts Act, 1971
+p. 30: Limitation Act, 1963
+p. 32: Armed Forces Tribunal Act, 2007
+p. 32: Limitation Act, 1963
+p. 34: Advocates Act, 1961
+p. 34: Armed Forces Tribunal Act, 2007
+p. 34: Enforcement Order, 1954
+p. 35: Consumer Protection Act, 1986
+p. 35: Limitation Act, 1963
+p. 36: Consumer Protection Act, 1986
+p. 38: Schedule to the Code
+p. 39: First Schedule to the Code
+p. 39: Order XVI in the First Schedule to the Code
+p. 39: Order XVII in the First Schedule to the Code
+p. 39: XII in the First Schedule to the Code
+p. 40: Order XXIII in the First Schedule to the Code
+p. 40: Order XXXVI in the First Schedule to the Code
+p. 40: XXIV in the First Schedule to the Code
+p. 45: Section and Name of the Act
+p. 46: Section and Name of the Act
+p. 47: Income Tax Act, 1961
+p. 47: Tax Act, 1961
+p. 48: Income Tax Act, 1961
+p. 48: Presidential and Vice-Presidential Elections Act
+p. 56: Indian Evidence Act, 1872
+p. 56: Order XXVI in the First Schedule to the Code
+p. 64: Advocates Act, 1961
+p. 64: ConsumerProlection Act, 1986
+p. 64: Representation of the Peoples Act, 1951
+p. 65: Business Profit Tax Act, 1947
+p. 65: Excess Profit Tax Act, 1940
+p. 65: Income Tax Act, 1961
+p. 65: Wealth Tax Act, 1957
+p. 66: Central Excise Act
+p. 66: Central Excise Act, 1944
+p. 66: Cess Act
+p. 66: Customs Act
+p. 66: Customs Act, 1962
+p. 66: Gold Control Act
+p. 66: Hotel Receipts Tax Act
+p. 66: ImportlExport Control Act, 1947
+p. 66: Sales Tax Act
+p. 67: Central Excise and Salt Act, 1944
+p. 67: Companies Act, 1956
+p. 67: Contract Act
+p. 67: Customs Act, 1962
+p. 67: Design Act
+p. 67: Electricity Refonns Commission Act, 1998
+p. 67: Electricity Supply Act, 1948
+p. 67: Indian Electricity Act
+p. 67: MRTP Act, 1969
+p. 67: Money Lending Act
+p. 67: Negotiable Instruments Act
+p. 67: Reconstruction of Financial Assets and Reinforcement of Security Interest Act, 2002
+p. 67: Sale of Goods Act
+p. 67: TRAI Act
+p.107: Advocates Act, 1961
+p.108: State Act

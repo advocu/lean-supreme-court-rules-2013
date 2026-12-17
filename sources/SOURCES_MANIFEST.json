@@ -1,0 +1,110 @@
+[
+  {
+    "file": "scr/scr_2013_sci_20240116.pdf",
+    "source": "Supreme Court of India (sci.gov.in/supreme-court-rules/)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/01/2024011691-1.pdf",
+    "download_date": "2026-12-17",
+    "pages": 109,
+    "bytes": 5105510,
+    "sha256": "dd53d9264107ed983f511bd153199bc4478df4ba37cef8ff7d753ef9328f9a43"
+  },
+  {
+    "file": "gazettes/amdt_2024_07_16_gsr457E.pdf",
+    "source": "Supreme Court of India (sci.gov.in/supreme-court-rules/)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/07/2024073073.pdf",
+    "download_date": "2026-12-17",
+    "pages": 2,
+    "bytes": 1600607,
+    "sha256": "c5e31fc00cbf27222abc406b5b37ca754f454dae8590b50de26cf5caafefbeec"
+  },
+  {
+    "file": "gazettes/amdt_2024_11_05_gsr688E.pdf",
+    "source": "Supreme Court of India (sci.gov.in/supreme-court-rules/)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2024/11/2024110732.pdf",
+    "download_date": "2026-12-17",
+    "pages": 2,
+    "bytes": 343872,
+    "sha256": "515865dd4b9c096317f26e607b26d0729172c17d27a314425cfa4e8672f92f62"
+  },
+  {
+    "file": "gazettes/amdt_2025_03_07_gsr163E.pdf",
+    "source": "e-Gazette of India (egazette.gov.in)",
+    "url": "https://egazette.gov.in/WriteReadData/2025/261508.pdf",
+    "download_date": "2026-12-17",
+    "pages": 2,
+    "bytes": 398984,
+    "sha256": "e1eb4469a363ce8d6cf6f1aced13b69614538e479a3ada2307c7f712c1ef60bb"
+  },
+  {
+    "file": "gazettes/amdt_2025_04_21_gsr240E.pdf",
+    "source": "Supreme Court of India (sci.gov.in/supreme-court-rules/)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2025/04/2025042231.pdf",
+    "download_date": "2026-12-17",
+    "pages": 4,
+    "bytes": 1786908,
+    "sha256": "ba36b825822c6abc0862fbe4ac6c4108793e083c59242a43e1975584506b5d44"
+  },
+  {
+    "file": "gazettes/amdt_2025_06_14_gsr385E.pdf",
+    "source": "Supreme Court of India (sci.gov.in/supreme-court-rules/)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2025/06/2025061698.pdf",
+    "download_date": "2026-12-17",
+    "pages": 2,
+    "bytes": 761542,
+    "sha256": "b64a0fe98ccd23ff9df55860af80554b5066553b359944fdc5ecea48ef1e1522"
+  },
+  {
+    "file": "statutes/bns_2023_egazette.pdf",
+    "source": "e-Gazette of India (Act 45 of 2023)",
+    "url": "https://egazette.gov.in/WriteReadData/2023/250883.pdf",
+    "download_date": "2026-12-17",
+    "pages": 102,
+    "bytes": 1382923,
+    "sha256": "67c92f7869420685e6cdc29b1bdde19fff91312b10241b3ed3e1163c5399600b"
+  },
+  {
+    "file": "statutes/bnss_2023_egazette.pdf",
+    "source": "e-Gazette of India (Act 46 of 2023)",
+    "url": "https://egazette.gov.in/WriteReadData/2023/250884.pdf",
+    "download_date": "2026-12-17",
+    "pages": 249,
+    "bytes": 2033181,
+    "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe"
+  },
+  {
+    "file": "statutes/bsa_2023_egazette.pdf",
+    "source": "e-Gazette of India (Act 47 of 2023)",
+    "url": "https://egazette.gov.in/WriteReadData/2023/250882.pdf",
+    "download_date": "2026-12-17",
+    "pages": 47,
+    "bytes": 1218408,
+    "sha256": "31ee68ea57b5303bf6697b5d8cb2004b9eb9180d7e9cbcbbdbf5bccab7cda5c1"
+  },
+  {
+    "file": "statutes/constitution_india.pdf",
+    "source": "Legislative Department, Ministry of Law and Justice (As on 1 May 2024)",
+    "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf",
+    "download_date": "2026-12-17",
+    "pages": 402,
+    "bytes": 2413611,
+    "sha256": "819ba7adc5e5ae4063f26c82472283ba682ddb662e5a7f864cf26984d99b26ed"
+  },
+  {
+    "file": "statutes/consumer_protection_2019_egazette.pdf",
+    "source": "e-Gazette of India (Act 35 of 2019)",
+    "url": "https://egazette.gov.in/WriteReadData/2019/210422.pdf",
+    "download_date": "2026-12-17",
+    "pages": 40,
+    "bytes": 1236998,
+    "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756"
+  },
+  {
+    "file": "statutes/income_tax_2025_egazette.pdf",
+    "source": "e-Gazette of India (Act 30 of 2025)",
+    "url": "https://egazette.gov.in/WriteReadData/2025/265620.pdf",
+    "download_date": "2026-12-17",
+    "pages": 572,
+    "bytes": 6428678,
+    "sha256": "7acfb16fd7f3db8b4f85fc532b6d6924478ef86fa2e5b7683d282f8825f8017c"
+  }
+]

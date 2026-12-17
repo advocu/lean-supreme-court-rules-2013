@@ -1,0 +1,20 @@
+# Lean 4 build artifacts
+.lake/
+lean/.lake/
+
+# Python caches & temporary files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.tmp
+
+# Rendered page images & local pendrive bundle (contains binary source PDFs)
+corpus/page_images/
+corpus/report_pages/
+pendrive_submission/
+
+# Third-party official Gazette & Central Act PDFs (cryptographically verified via SHA-256)
+sources/**/*.pdf
+!sources/SHA256SUMS.txt
+!sources/SOURCES_MANIFEST.json

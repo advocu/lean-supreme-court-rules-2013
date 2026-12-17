@@ -1,0 +1,662 @@
+{
+  "title": "Supreme Court Rules, 2013 (Working Consolidated Index up to G.S.R. 385(E) dt. 14.06.2025)",
+  "counts": {
+    "parts": 9,
+    "orders": 57,
+    "rules": 535,
+    "schedules": 4,
+    "forms": 30,
+    "amending_gsrs": 6,
+    "principal_pages_in_scope": 96,
+    "excluded_pages_in_pdf": "97-105 (AoR Exam Regulations & Contempt Rules 1975)"
+  },
+  "orders": [
+    {
+      "order": "I",
+      "title": "INTERPRETATION, ETC.",
+      "pdf_start": 1,
+      "pdf_end": 2,
+      "rule_count": 4
+    },
+    {
+      "order": "II",
+      "title": "OFFICES OF THE COURT: SITTINGS, ETC.",
+      "pdf_start": 2,
+      "pdf_end": 3,
+      "rule_count": 6
+    },
+    {
+      "order": "III",
+      "title": "OFFICERS OF THE COURT, ETC.",
+      "pdf_start": 3,
+      "pdf_end": 4,
+      "rule_count": 8
+    },
+    {
+      "order": "IV",
+      "title": "ADVOCATES",
+      "pdf_start": 4,
+      "pdf_end": 8,
+      "rule_count": 23
+    },
+    {
+      "order": "V",
+      "title": "BUSINESS IN CHAMBERS",
+      "pdf_start": 8,
+      "pdf_end": 11,
+      "rule_count": 4
+    },
+    {
+      "order": "VI",
+      "title": "CONSTITUTION OF DIVISION COURTS AND POWERS OF A SINGLE JUDGE",
+      "pdf_start": 11,
+      "pdf_end": 11,
+      "rule_count": 6
+    },
+    {
+      "order": "VII",
+      "title": "PROCEEDINGS BY OR AGAINST MINORS OR PERSONS OF UNSOUND MIND",
+      "pdf_start": 11,
+      "pdf_end": 13,
+      "rule_count": 13
+    },
+    {
+      "order": "VIII",
+      "title": "DOCUMENTS",
+      "pdf_start": 13,
+      "pdf_end": 14,
+      "rule_count": 9
+    },
+    {
+      "order": "IX",
+      "title": "AFFIDAVITS",
+      "pdf_start": 15,
+      "pdf_end": 15,
+      "rule_count": 13
+    },
+    {
+      "order": "X",
+      "title": "INSPECTION, SEARCH, ETC.",
+      "pdf_start": 15,
+      "pdf_end": 16,
+      "rule_count": 4
+    },
+    {
+      "order": "XI",
+      "title": "NOTICES OF MOTION",
+      "pdf_start": 16,
+      "pdf_end": 16,
+      "rule_count": 7
+    },
+    {
+      "order": "XII",
+      "title": "JUDGMENTS, DECREES AND ORDERS",
+      "pdf_start": 16,
+      "pdf_end": 17,
+      "rule_count": 10
+    },
+    {
+      "order": "XIII",
+      "title": "COPYING",
+      "pdf_start": 17,
+      "pdf_end": 18,
+      "rule_count": 8
+    },
+    {
+      "order": "XIV",
+      "title": "PAYMENT INTO AND OUT OF COURT OF SUITORS' FUNDS",
+      "pdf_start": 18,
+      "pdf_end": 19,
+      "rule_count": 14
+    },
+    {
+      "order": "XV",
+      "title": "PETITIONS GENERALLY",
+      "pdf_start": 19,
+      "pdf_end": 20,
+      "rule_count": 11
+    },
+    {
+      "order": "XVI",
+      "title": "HEARING OF APPEALS",
+      "pdf_start": 20,
+      "pdf_end": 20,
+      "rule_count": 4
+    },
+    {
+      "order": "XVII",
+      "title": "MISCELLANEOUS",
+      "pdf_start": 20,
+      "pdf_end": 20,
+      "rule_count": 3
+    },
+    {
+      "order": "XVIII",
+      "title": "APPEALS AND APPLICATIONS BY INDIGENT PERSON",
+      "pdf_start": 21,
+      "pdf_end": 22,
+      "rule_count": 15
+    },
+    {
+      "order": "XIX",
+      "title": "APPEALS ON CERTIFICATE BY HIGH COURT",
+      "pdf_start": 22,
+      "pdf_end": 27,
+      "rule_count": 40
+    },
+    {
+      "order": "XX",
+      "title": "CRIMINAL APPEALS",
+      "pdf_start": 27,
+      "pdf_end": 29,
+      "rule_count": 21
+    },
+    {
+      "order": "XXI",
+      "title": "SPECIAL LEAVE PETITIONS (CIVIL)",
+      "pdf_start": 30,
+      "pdf_end": 32,
+      "rule_count": 15
+    },
+    {
+      "order": "XXII",
+      "title": "SPECIAL LEAVE PETITIONS IN CRIMINAL PROCEEDINGS",
+      "pdf_start": 32,
+      "pdf_end": 34,
+      "rule_count": 12
+    },
+    {
+      "order": "XXIII",
+      "title": "APPEALS UNDER SECTION 38 OF THE ADVOCATES ACT, 1961",
+      "pdf_start": 34,
+      "pdf_end": 35,
+      "rule_count": 14
+    },
+    {
+      "order": "XXIV",
+      "title": "APPEALS UNDER SECTION 23 OF THE CONSUMER PROTECTION ACT, 1986",
+      "pdf_start": 35,
+      "pdf_end": 36,
+      "rule_count": 8
+    },
+    {
+      "order": "XXV",
+      "title": "PARTIES TO SUITS",
+      "pdf_start": 36,
+      "pdf_end": 36,
+      "rule_count": 5
+    },
+    {
+      "order": "XXVI",
+      "title": "PLAINTS",
+      "pdf_start": 36,
+      "pdf_end": 37,
+      "rule_count": 12
+    },
+    {
+      "order": "XXVII",
+      "title": "ISSUE AND SERVICE OF SUMMONS",
+      "pdf_start": 37,
+      "pdf_end": 37,
+      "rule_count": 8
+    },
+    {
+      "order": "XXVIII",
+      "title": "WRITTEN STATEMENT, SET-OFF AND COUNTER-CLAIM",
+      "pdf_start": 37,
+      "pdf_end": 38,
+      "rule_count": 10
+    },
+    {
+      "order": "XXIX",
+      "title": "PLEADINGS GENERALLY",
+      "pdf_start": 38,
+      "pdf_end": 38,
+      "rule_count": 10
+    },
+    {
+      "order": "XXX",
+      "title": "DISCOVERY AND INSPECTION",
+      "pdf_start": 38,
+      "pdf_end": 39,
+      "rule_count": 7
+    },
+    {
+      "order": "XXXI",
+      "title": "ADMISSIONS",
+      "pdf_start": 39,
+      "pdf_end": 39,
+      "rule_count": 1
+    },
+    {
+      "order": "XXXII",
+      "title": "SUMMONING AND ATTENDANCE OF WITNESSES",
+      "pdf_start": 39,
+      "pdf_end": 39,
+      "rule_count": 2
+    },
+    {
+      "order": "XXXIII",
+      "title": "ADJOURNMENTS",
+      "pdf_start": 39,
+      "pdf_end": 39,
+      "rule_count": 1
+    },
+    {
+      "order": "XXXIV",
+      "title": "HEARING OF THE SUIT",
+      "pdf_start": 39,
+      "pdf_end": 39,
+      "rule_count": 4
+    },
+    {
+      "order": "XXXV",
+      "title": "WITHDRAWAL AND ADJUSTMENT OF SUITS",
+      "pdf_start": 40,
+      "pdf_end": 40,
+      "rule_count": 2
+    },
+    {
+      "order": "XXXVI",
+      "title": "PAYMENT INTO COURT",
+      "pdf_start": 40,
+      "pdf_end": 40,
+      "rule_count": 1
+    },
+    {
+      "order": "XXXVII",
+      "title": "SPECIAL CASE",
+      "pdf_start": 40,
+      "pdf_end": 40,
+      "rule_count": 1
+    },
+    {
+      "order": "XXXVIII",
+      "title": "APPLICATIONS FOR ENFORCEMENT OF FUNDAMENTAL RIGHTS (ARTICLE 32)",
+      "pdf_start": 40,
+      "pdf_end": 42,
+      "rule_count": 13
+    },
+    {
+      "order": "XXXIX",
+      "title": "APPLICATIONS FOR TRANSFER OF CRIMINAL PROCEEDING (S. 406 CRPC / S. 11 TADA)",
+      "pdf_start": 42,
+      "pdf_end": 43,
+      "rule_count": 4
+    },
+    {
+      "order": "XL",
+      "title": "APPLICATIONS FOR TRANSFER UNDER ARTICLE 139A(1)",
+      "pdf_start": 43,
+      "pdf_end": 45,
+      "rule_count": 10
+    },
+    {
+      "order": "XLI",
+      "title": "APPLICATIONS FOR TRANSFER UNDER ARTICLE 139A(2) AND SECTION 25 CPC",
+      "pdf_start": 45,
+      "pdf_end": 45,
+      "rule_count": 5
+    },
+    {
+      "order": "XLII",
+      "title": "SPECIAL REFERENCE UNDER ARTICLE 143",
+      "pdf_start": 45,
+      "pdf_end": 45,
+      "rule_count": 5
+    },
+    {
+      "order": "XLIII",
+      "title": "REFERENCE BY PRESIDENT UNDER ARTICLE 317(1) OR STATUTE / GOVERNOR",
+      "pdf_start": 45,
+      "pdf_end": 46,
+      "rule_count": 6
+    },
+    {
+      "order": "XLIV",
+      "title": "REFERENCE BY CENTRAL GOVERNMENT / STATUTORY TRIBUNALS",
+      "pdf_start": 46,
+      "pdf_end": 47,
+      "rule_count": 12
+    },
+    {
+      "order": "XLV",
+      "title": "REFERENCE UNDER SECTION 257 OF THE INCOME TAX ACT, 1961",
+      "pdf_start": 47,
+      "pdf_end": 48,
+      "rule_count": 13
+    },
+    {
+      "order": "XLVI",
+      "title": "ELECTION PETITIONS (PRESIDENTIAL AND VICE-PRESIDENTIAL ELECTIONS ACT, 1952)",
+      "pdf_start": 48,
+      "pdf_end": 51,
+      "rule_count": 40
+    },
+    {
+      "order": "XLVII",
+      "title": "REVIEW",
+      "pdf_start": 51,
+      "pdf_end": 51,
+      "rule_count": 5
+    },
+    {
+      "order": "XLVIII",
+      "title": "CURATIVE PETITION",
+      "pdf_start": 51,
+      "pdf_end": 52,
+      "rule_count": 4
+    },
+    {
+      "order": "XLIX",
+      "title": "COSTS",
+      "pdf_start": 52,
+      "pdf_end": 52,
+      "rule_count": 3
+    },
+    {
+      "order": "L",
+      "title": "TAXATION",
+      "pdf_start": 52,
+      "pdf_end": 54,
+      "rule_count": 42
+    },
+    {
+      "order": "LI",
+      "title": "NOTICE OF PROCEEDINGS TO ATTORNEY-GENERAL OR ADVOCATE-GENERAL",
+      "pdf_start": 55,
+      "pdf_end": 55,
+      "rule_count": 2
+    },
+    {
+      "order": "LII",
+      "title": "FORMS TO BE USED",
+      "pdf_start": 55,
+      "pdf_end": 55,
+      "rule_count": 2
+    },
+    {
+      "order": "LIII",
+      "title": "SERVICE OF DOCUMENTS",
+      "pdf_start": 55,
+      "pdf_end": 56,
+      "rule_count": 8
+    },
+    {
+      "order": "LIV",
+      "title": "COMMISSIONS",
+      "pdf_start": 56,
+      "pdf_end": 57,
+      "rule_count": 8
+    },
+    {
+      "order": "LV",
+      "title": "POWER TO DISPENSE AND INHERENT POWERS",
+      "pdf_start": 57,
+      "pdf_end": 57,
+      "rule_count": 7
+    },
+    {
+      "order": "LVI",
+      "title": "DESTRUCTION OF RECORDS",
+      "pdf_start": 57,
+      "pdf_end": 59,
+      "rule_count": 9
+    },
+    {
+      "order": "LVII",
+      "title": "REPEAL",
+      "pdf_start": 59,
+      "pdf_end": 59,
+      "rule_count": 1
+    }
+  ],
+  "forms": [
+    {
+      "form_no": 1,
+      "title": "Application for the Registration of a Clerk",
+      "cited_rule": "Order IV Rule 13",
+      "pdf_page": 68
+    },
+    {
+      "form_no": 2,
+      "title": "Form of Summons for an Order in Chambers",
+      "cited_rule": "Order V",
+      "pdf_page": 69
+    },
+    {
+      "form_no": 3,
+      "title": "Notice of Appeal from Registrar",
+      "cited_rule": "Order V Rule 3",
+      "pdf_page": 70
+    },
+    {
+      "form_no": 4,
+      "title": "Notice of Motion",
+      "cited_rule": "Order XI Rule 2",
+      "pdf_page": 71
+    },
+    {
+      "form_no": 5,
+      "title": "Form of Oath by Translator",
+      "cited_rule": "Order VIII Rule 4",
+      "pdf_page": 72
+    },
+    {
+      "form_no": 6,
+      "title": "Application for Production of Record",
+      "cited_rule": "Order X Rule 1",
+      "pdf_page": 72
+    },
+    {
+      "form_no": 7,
+      "title": "Notice to the Respondent of Lodgement of Petition of Appeal",
+      "cited_rule": "Order XIX Rule 8",
+      "pdf_page": 73
+    },
+    {
+      "form_no": 8,
+      "title": "Memorandum of Appearance in Person",
+      "cited_rule": "Order XIX Rule 9",
+      "pdf_page": 74
+    },
+    {
+      "form_no": 9,
+      "title": "Memorandum of Appearance through Advocate-on-Record",
+      "cited_rule": "Order XIX Rule 9",
+      "pdf_page": 75
+    },
+    {
+      "form_no": 10,
+      "title": "Certificate to the Advocate appointed at the cost of the State",
+      "cited_rule": "Order XX Rule 16 and Order XXII Rule 7(3)",
+      "pdf_page": 76
+    },
+    {
+      "form_no": 11,
+      "title": "Notice to Respondent of Lodging of Appeal",
+      "cited_rule": "Order XX Rule 5",
+      "pdf_page": 77
+    },
+    {
+      "form_no": 12,
+      "title": "Summons for Disposal of Suit",
+      "cited_rule": "Order XXVII Rule 1",
+      "pdf_page": 78
+    },
+    {
+      "form_no": 13,
+      "title": "Notice of Appearance",
+      "cited_rule": "Order XXVII Rule 7",
+      "pdf_page": 79
+    },
+    {
+      "form_no": 14,
+      "title": "Summons for Directions",
+      "cited_rule": "Order XXVII Rule 8",
+      "pdf_page": 80
+    },
+    {
+      "form_no": 15,
+      "title": "Notice of Payment of Money into Court",
+      "cited_rule": "Order XXXVI",
+      "pdf_page": 81
+    },
+    {
+      "form_no": 16,
+      "title": "Acceptance of Sum Paid into Court",
+      "cited_rule": "Order XXXVI",
+      "pdf_page": 82
+    },
+    {
+      "form_no": 17,
+      "title": "Notice to the Attorney-General for India of Reference under Article 143",
+      "cited_rule": "Order XLII",
+      "pdf_page": 82
+    },
+    {
+      "form_no": 18,
+      "title": "Notice to Parties of Reference under Article 143",
+      "cited_rule": "Order XLII",
+      "pdf_page": 83
+    },
+    {
+      "form_no": 19,
+      "title": "Summons to Attend Taxation",
+      "cited_rule": "Order L Rule 11",
+      "pdf_page": 84
+    },
+    {
+      "form_no": 20,
+      "title": "Affidavit of Service of Summons",
+      "cited_rule": "Order LIII Rule 5",
+      "pdf_page": 85
+    },
+    {
+      "form_no": 21,
+      "title": "Affidavit of Service by Post",
+      "cited_rule": "Order LIII Rule 5",
+      "pdf_page": 86
+    },
+    {
+      "form_no": 22,
+      "title": "Certificate of Taxation",
+      "cited_rule": "Order L",
+      "pdf_page": 87
+    },
+    {
+      "form_no": 23,
+      "title": "Notice for Proceedings to Attorney-General or Advocate-General",
+      "cited_rule": "Order LI Rule 1",
+      "pdf_page": 88
+    },
+    {
+      "form_no": 24,
+      "title": "Writ of Commission",
+      "cited_rule": "Order LIV",
+      "pdf_page": 89
+    },
+    {
+      "form_no": 25,
+      "title": "Form of Lodgment Schedule",
+      "cited_rule": "(Unstated; Order XIV Rule 3)",
+      "pdf_page": 90
+    },
+    {
+      "form_no": 26,
+      "title": "Deposit Repayment Order and Voucher (Form T.R. 61)",
+      "cited_rule": "(Unstated; Order XIV Rule 8)",
+      "pdf_page": 91
+    },
+    {
+      "form_no": 27,
+      "title": "Form of Bank Guarantee",
+      "cited_rule": "(Unstated; Order V Rule 2(30))",
+      "pdf_page": 92
+    },
+    {
+      "form_no": 28,
+      "title": "Special Leave Petition (Under Article 136)",
+      "cited_rule": "Order XXI Rule 3(1)(a)",
+      "pdf_page": 93
+    },
+    {
+      "form_no": 29,
+      "title": "Application for Issue of Certified Copy / Unauthenticated Copy",
+      "cited_rule": "Order XIII Rule 3",
+      "pdf_page": 95
+    },
+    {
+      "form_no": 30,
+      "title": "Appearance Slip",
+      "cited_rule": "(Unstated; Order IV Rule 10 Expln.(c))",
+      "pdf_page": 96
+    }
+  ],
+  "amendments": [
+    {
+      "gsr": "G.S.R. 367(E) & 368(E)",
+      "date": "2014-05-27",
+      "pub_date": "2014-05-29",
+      "wef": "2014-08-19",
+      "title": "Supreme Court Rules, 2013 (Principal)",
+      "file": "scr/scr_2013_sci_20240116.pdf"
+    },
+    {
+      "gsr": "Circular F.No.122/Judl.2014",
+      "date": "2014-08-19",
+      "pub_date": "2014-08-19",
+      "wef": "2014-08-19",
+      "title": "Circular on Order XV paper size & Form 30 Note",
+      "file": "scr/scr_2013_sci_20240116.pdf"
+    },
+    {
+      "gsr": "G.S.R. 670(E)",
+      "date": "2019-09-17",
+      "pub_date": "2019-09-18",
+      "wef": "2019-09-18",
+      "title": "Supreme Court (Amendment) Rules, 2019",
+      "file": "scr/scr_2013_sci_20240116.pdf"
+    },
+    {
+      "gsr": "G.S.R. 457(E)",
+      "date": "2024-07-16",
+      "pub_date": "2024-07-29",
+      "wef": "2024-08-01",
+      "title": "Supreme Court (Amendment) Rules, 2024",
+      "file": "gazettes/amdt_2024_07_16_gsr457E.pdf"
+    },
+    {
+      "gsr": "G.S.R. 688(E)",
+      "date": "2024-11-05",
+      "pub_date": "2024-11-06",
+      "wef": "2024-11-06",
+      "title": "Supreme Court (Second Amendment) Rules, 2024",
+      "file": "gazettes/amdt_2024_11_05_gsr688E.pdf"
+    },
+    {
+      "gsr": "G.S.R. 163(E)",
+      "date": "2025-03-07",
+      "pub_date": "2025-03-07",
+      "wef": "2025-03-07",
+      "title": "Supreme Court (Amendment) Rules, 2025",
+      "file": "gazettes/amdt_2025_03_07_gsr163E.pdf"
+    },
+    {
+      "gsr": "G.S.R. 240(E)",
+      "date": "2025-04-21",
+      "pub_date": "2025-04-21",
+      "wef": "2025-04-21",
+      "title": "Supreme Court (Amendment) Rules, 2025",
+      "file": "gazettes/amdt_2025_04_21_gsr240E.pdf"
+    },
+    {
+      "gsr": "G.S.R. 385(E)",
+      "date": "2025-06-14",
+      "pub_date": "2025-06-14",
+      "wef": "2025-07-14",
+      "title": "Supreme Court (Amendment) Rules, 2025",
+      "file": "gazettes/amdt_2025_06_14_gsr385E.pdf"
+    }
+  ]
+}

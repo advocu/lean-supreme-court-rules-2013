@@ -1,0 +1,9 @@
+name = "scr2013"
+version = "0.1.0"
+defaultTargets = ["SCR2013", "SCR2013Test"]
+
+[[lean_lib]]
+name = "SCR2013"
+
+[[lean_lib]]
+name = "SCR2013Test"
