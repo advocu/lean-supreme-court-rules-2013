@@ -1,7 +1,7 @@
-✔ [2/9] Built SCR2013.Model (673ms)
-✔ [3/9] Built SCR2013.Facts (237ms)
-✔ [4/9] Built SCR2013.Proofs (379ms)
-✔ [5/9] Built SCR2013 (146ms)
-✔ [7/9] Built SCR2013Test.Checks (177ms)
-✔ [8/9] Built SCR2013Test (149ms)
+✔ [2/9] Built SCR2013.Model (660ms)
+✔ [3/9] Built SCR2013.Facts (232ms)
+✔ [4/9] Built SCR2013.Proofs (378ms)
+✔ [5/9] Built SCR2013 (148ms)
+✔ [7/9] Built SCR2013Test.Checks (166ms)
+✔ [8/9] Built SCR2013Test (150ms)
 Build completed successfully (9 jobs).

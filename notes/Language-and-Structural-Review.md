@@ -52,7 +52,7 @@ Every entry below was verified directly on the rendered PNG page images (`corpus
 - **Order XIV, rr. 3–4 (p. 18):** `lodgement schedule` immediately followed by `lodgment schedule` in the next sentence.
 - **Order XV, r. 1(2) (p. 19):** `Where respondent appears` (missing `the`).
 - **Order XVIII, r. 1(b) (p. 21):** `for the cost of respondent` (missing `the`).
-- **Order XIX, r. 12(1) (p. 24):** printed `12. (i)` instead of `12. (1)` before `(2)`; **r. 11(2) (p. 24):** `from of the English transcript` (duplicate preposition `from of` — verify! Wait: printed on `page-024.png`!).
+- **Order XIX, r. 12(1) (p. 24):** printed `12. (i)` instead of `12. (1)` before `(2)`; **r. 11(2) (p. 24):** `Court appealed from of of the English transcript` (duplicated preposition `of of`, confirmed directly on `page-024.png`).
 - **Order XX, r. 5(3) (`G.S.R. 670(E)` item 6, p. 108):** `sentence of life imprisonment of death penalty` (`of` instead of `or`).
 - **Order XXII, r. 9 (p. 34):** `time,say,` (missing space).
 - **Order XXIII, r. 1 (p. 34):** `communicated to aggrieved person` (missing `the`); **r. 3 (p. 34):** `demy-foolscape size,or` (`foolscape` misspelling + missing space); **G.S.R. 670(E) item 8 (p. 108):** omits `(a)` before `(b)`.
@@ -65,7 +65,9 @@ Every entry below was verified directly on the rendered PNG page images (`corpus
 - **Order L, r. 17 (p. 53):** `under article 143 and 317(1)` (`article` singular); **r. 21 (p. 53):** `the Schedule II` (vs `Second Schedule` in r. 22).
 - **Order LII, r. 1 (p. 55):** `Every writ, summons, orders, warrant` (`orders` plural).
 - **Order LIII, r. 3 (p. 56):** `or acknowledge the service of, notice` (stray comma) and `registered /Speed Post A.D.`.
+- **G.S.R. 457(E) (16.07.2024):** `(2) 2. They shall come into force...` (merged sub-rule `(2)` and rule `2.` labels) and lowercase `in order II`.
 - **G.S.R. 688(E) (05.11.2024):** r. 1(2): `publication on the Official Gazette` (`on` instead of `in`); item 4: `in rule 6,for rule 6,`; `partial Court Working days` (capital `W`).
+- **G.S.R. 385(E) (14.06.2025):** Order II r. 1 prints stray comma `offices of the Court, shall, subject...`; r. 3 ends `as the Chief Justice may direct".` (period before final period omitted).
 
 ---
 
